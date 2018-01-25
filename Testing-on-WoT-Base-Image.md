@@ -1,5 +1,5 @@
 
-### Follow these steps to test this code into a Mozilla WoT gateway image running on Raspberry PI 
+### Follow these steps to test this code on a Mozilla WoT gateway image running on Raspberry PI 
 
 0. Connect to a terminal in your Raspberry PI 
 1. Login as superuser `(sudo su)`
